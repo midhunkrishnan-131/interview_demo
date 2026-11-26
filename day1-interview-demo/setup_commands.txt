@@ -1,0 +1,23 @@
+# Windows PowerShell setup
+
+mkdir day1-interview-demo
+cd day1-interview-demo
+
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+python -m pip install requests rich
+python -m pip freeze > requirements.txt
+
+git init
+git add .
+git commit -m "Initial Python project setup"
+
+# Compare outside and inside the virtual environment:
+deactivate
+python -m pip --version
+where python
+
+.\venv\Scripts\Activate.ps1
+python -m pip --version
+where python

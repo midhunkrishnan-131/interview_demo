@@ -1,0 +1,18 @@
+# Day 1 Interview Demo
+
+This project demonstrates a clean Python project setup with:
+
+- Virtual environment (`venv/`)
+- `requirements.txt`
+- `.gitignore`
+- Git initialization and first commit
+- Interview explanation
+- Commands used to compare Python paths
+
+The actual `venv/` directory is intentionally not included in this ZIP because virtual environments are machine-specific and should not be committed or shared. Recreate it with:
+
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```

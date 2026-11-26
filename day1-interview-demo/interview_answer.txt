@@ -1,0 +1,9 @@
+When I start a new Python project, I first create a dedicated project folder and create a virtual environment using `python -m venv venv`. I activate the environment before installing any project dependencies.
+
+I use a virtual environment because it isolates the project's Python packages from my system Python and from other projects. For example, one project might require requests version X while another project requires a different version. Without isolation, installing or upgrading packages for one project could break another project.
+
+After activating the environment, I install the required packages and generate a requirements.txt file using `pip freeze`. The requirements file records the installed package versions, so the same dependency versions can be installed later and the project environment can be reproduced consistently.
+
+Activation also changes the PATH for the current terminal session. The virtual environment's Scripts directory is placed before the normal Python installation, so commands such as python and pip point to the project's virtual environment.
+
+Finally, I initialize Git, create a .gitignore that excludes venv/ and __pycache__/, and make the first commit. This gives me an isolated, reproducible, and version-controlled Python project from the beginning.
